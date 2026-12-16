@@ -1,0 +1,29 @@
+.img-carousel nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+/* Horizontal strip — overflow hidden so only the buttons scroll it */
+.img-carousel ul {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 440px;
+  overflow: hidden;
+}
+
+.img-carousel li {
+  flex: 0 0 auto; /* don't shrink — every slide keeps its width */
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.img-carousel li img {
+  display: block;
+  width: 200px;
+  height: 200px;
+  object-fit: cover; /* crop to square without distortion */
+}

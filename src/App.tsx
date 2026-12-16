@@ -1,13 +1,19 @@
 import { useState } from 'react'
 import type { ComponentType } from 'react'
-import UseStateDemo from './demos/UseStateDemo'
+import UseStateDemo from './demos/UseState/UseStateDemo'
 import UseEffectDemo from './demos/UseEffect/UseEffectDemo'
 import './App.css'
+import UseRefDemo from './demos/useRef/useRef'
+import DOM_ref from './demos/useRef/DOM with ref/DOM_ref'
+import UseMemoDemo from './demos/UseMemo/useMemo'
 
 // To add a new hook demo: create the file in src/demos/, import it, add an entry here.
 const demos = [
   { label: 'useState', Component: UseStateDemo },
   { label: 'useEffect', Component: UseEffectDemo },
+  { label: 'useRef', Component: UseRefDemo },
+  {label: 'DOM with ref', Component: DOM_ref},
+  { label: 'useMemo', Component: UseMemoDemo },
 ] satisfies { label: string; Component: ComponentType }[]
 
 type DemoLabel = (typeof demos)[number]['label']
